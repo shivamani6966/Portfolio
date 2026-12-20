@@ -1007,9 +1007,24 @@ body.cursor-hover .cursor-outline {
   }
 }
 
+/* Always keep project grid cards immediately visible (fixes mobile scroll-reveal hide bug) */
+#projects-grid,
+#projects-grid .project-card,
+.projects__grid.reveal {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
 @media screen and (max-width: 600px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
   .container {
     padding-inline: 1rem;
+    width: 100%;
   }
 
   .nav__logo {
@@ -1035,22 +1050,27 @@ body.cursor-hover .cursor-outline {
   }
 
   .home__card {
-    padding: 1.35rem 1.15rem;
+    padding: 1.35rem 1.1rem;
     border-radius: 1.4rem;
     gap: 1.15rem;
+    width: 100%;
+    max-width: 100%;
   }
 
   .home__card-top {
-    grid-template-columns: 1fr;
-    justify-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
     gap: 1rem;
+    width: 100%;
   }
 
   .home__card-top .profile-frame {
     order: -1;
-    width: 145px;
-    height: 145px;
+    width: 140px;
+    height: 140px;
+    margin: 0 auto;
   }
 
   .home__stats {

@@ -50,9 +50,15 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.12 }
+  { threshold: 0.01 }
 );
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+document.querySelectorAll('.reveal').forEach(el => {
+  if (el.id === 'projects-grid' || el.closest('#projects')) {
+    el.classList.add('visible');
+  } else {
+    observer.observe(el);
+  }
+});
 
 /*=============== RENDER PROJECTS GRID (index.html) ===============*/
 const projectsGrid = document.getElementById('projects-grid');

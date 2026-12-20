@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Detail | Shivamani — 3D Artist</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <header class="header scroll-header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">SHIVAMANI<span>&nbsp;· 3D</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="index.html#home" class="nav__link">Home</a></li>
+          <li><a href="index.html#projects" class="nav__link active-link">Projects</a></li>
+          <li><a href="index.html#experience" class="nav__link">Experience</a></li>
+          <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <button class="nav__close" id="nav-close" aria-label="Close menu">✕</button>
+      </div>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <main class="detail-hero">
+    <div class="container" id="project-detail-root">
+      <!-- Populated dynamically by main.js from projects.js -->
+    </div>
+  </main>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__btn lightbox__close" id="lightbox-close" aria-label="Close">✕</button>
+    <button class="lightbox__btn lightbox__prev" id="lightbox-prev" aria-label="Previous">‹</button>
+    <img src="" alt="" class="lightbox__img" id="lightbox-img" />
+    <button class="lightbox__btn lightbox__next" id="lightbox-next" aria-label="Next">›</button>
+    <div class="lightbox__caption" id="lightbox-caption"></div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      © 2026 <strong style="color: var(--title-color);">Shivamani</strong> · 3D Artist &amp; 3D Generalist
+    </div>
+  </footer>
+
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

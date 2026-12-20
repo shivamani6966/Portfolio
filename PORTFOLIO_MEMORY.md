@@ -1,0 +1,26 @@
+# Shivamani — 3D Artist Portfolio Memory
+
+- **Owner:** Shivamani (`3D Artist & 3D Generalist`)
+- **Project Root:** `D:\Antigravity\Storage\Shivamani_3D_Portfolio`
+- **Resume Source:** `D:\Antigravity\Job_Search\Resume\Shivamani_3D_Artist_Resume.pdf`
+- **ArtStation:** `https://www.artstation.com/shivamanimokka`
+- **LinkedIn:** `https://www.linkedin.com/in/shivamanimokka36`
+- **Email:** `mokkashivamani@gmail.com`
+- **Phone:** `+91 8008323196`
+- **Hosting:** Netlify (`https://app.netlify.com/drop` or `netlify deploy --prod`)
+- **Live URL:** `https://precious-heliotrope-d57a48.netlify.app`
+- **Netlify Drop Dashboard:** `https://app.netlify.com/drop/precious-heliotrope-d57a48`
+
+## Structure
+- `index.html` — Main portfolio landing page (vibrant dark theme, category filters, experience, skills, contact)
+- `project.html` — Dedicated project detail page (`?id=<project-id>`) with HD Lightbox viewer & Next/Prev navigation
+- `assets/css/style.css` — All responsive styles & animations
+- `assets/js/projects.js` — Project titles, descriptions, tools, cover & gallery image arrays
+- `assets/js/main.js` — Custom cursor, filtering, dynamic detail page rendering, lightbox
+- `assets/images/` — Place real exported ArtStation renders here
+
+## Update Workflow
+1. Edit the requested HTML/CSS/JS or swap images in `assets/images/`.
+2. Update `assets/js/projects.js` if adding/renaming projects or gallery renders.
+3. Redeploy `D:\Antigravity\Storage\Shivamani_3D_Portfolio` to Netlify (via Netlify CLI or Netlify Drop).
+4. Record any new user corrections/preferences in this file with the date.

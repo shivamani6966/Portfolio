@@ -7,9 +7,10 @@
 - **LinkedIn:** `https://www.linkedin.com/in/shivamanimokka36`
 - **Email:** `mokkashivamani@gmail.com`
 - **Phone:** `+91 8008323196`
-- **Hosting:** Netlify (`https://app.netlify.com/drop` or `netlify deploy --prod`)
-- **Live URL:** `https://precious-heliotrope-d57a48.netlify.app`
-- **Netlify Drop Dashboard:** `https://app.netlify.com/drop/precious-heliotrope-d57a48`
+- **Hosting:** GitHub Pages (`https://github.com/shivamani6966/Portfolio`)
+- **Live URL:** `https://shivamani6966.github.io/Portfolio/`
+- **GitHub Repo:** `https://github.com/shivamani6966/Portfolio.git` (`main` branch, auto-deploys on push)
+- **Previous Netlify URL:** `https://precious-heliotrope-d57a48.netlify.app`
 
 ## Structure
 - `index.html` — Main portfolio landing page (vibrant dark theme, category filters, experience, skills, contact)

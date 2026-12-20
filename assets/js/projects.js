@@ -245,7 +245,7 @@ const PROJECTS = [
     fullDesc: 'Character modeling, weathered yellow metallic PBR texturing, and emotional lighting tribute featuring 9 rendered animation frames.',
     tools: ['Blender', 'Substance Painter', 'Maya'],
     deliverables: '9 Rendered Sequence Frames',
-    cover: 'assets/images/works/wall_e/shivamani-wall-e0001.jpg',
+    cover: 'assets/images/works/wall_e/shivamani-wall-e0101.jpg',
     gallery: [
       { src: 'assets/images/works/wall_e/shivamani-wall-e0001.jpg', caption: 'Wall-E — Frame 0001' },
       { src: 'assets/images/works/wall_e/shivamani-wall-e0101.jpg', caption: 'Wall-E — Frame 0101' },

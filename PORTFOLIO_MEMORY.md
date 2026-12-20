@@ -23,5 +23,7 @@
 ## Update Workflow
 1. Edit the requested HTML/CSS/JS or swap images in `assets/images/`.
 2. Update `assets/js/projects.js` if adding/renaming projects or gallery renders.
-3. Redeploy `D:\Antigravity\Storage\Shivamani_3D_Portfolio` to Netlify (via Netlify CLI or Netlify Drop).
-4. Record any new user corrections/preferences in this file with the date.
+3. Bump cache-bust query strings (`?v=N`) in `index.html` / `projects.js` so mobile browsers never show stale cached assets.
+4. Push `D:\Antigravity\Storage\Shivamani_3D_Portfolio` to GitHub `origin main` (auto-deploys to GitHub Pages).
+5. **Mandatory Rule (2026-12-20):** ALWAYS verify every portfolio update works properly on **BOTH Desktop AND Mobile** before confirming done.
+6. Record any new user corrections/preferences in this file with the date.
